@@ -201,7 +201,9 @@ Some ideas are better introduced through a working repository than a premature a
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yassine-Drira&bg_color=09090F&color=C9C6D5&title_color=B7A5FF&line=9B8AFB&point=EAE7FF&area=true&hide_border=true&custom_title=SIGNAL%20OVER%20TIME" width="100%" alt="GitHub activity graph"/>
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Yassine-Drira&bg_color=09090F&color=C9C6D5&title_color=B7A5FF&line=9B8AFB&point=EAE7FF&area=true&hide_border=true&custom_title=SIGNAL%20OVER%20TIME" width="100%" alt="GitHub activity graph"/>
+
 
 </div>
 
