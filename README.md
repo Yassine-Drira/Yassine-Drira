@@ -1,5 +1,5 @@
 
-<div align="center">
+<div align="center"> 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090F,35:17152B,70:30245B,100:09090F&text=YASSINE.exe&fontColor=EAE7FF&fontSize=60&fontAlignY=38&desc=Curiosity%20compiled.%20Ideas%20in%20production.&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="YASSINE.exe"/>
 
