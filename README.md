@@ -191,9 +191,9 @@ Some ideas are better introduced through a working repository than a premature a
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Yassine-Drira&show_icons=true&hide_border=true&bg_color=09090F&title_color=B7A5FF&icon_color=9B8AFB&text_color=C9C6D5&rank_icon=github" height="165" alt="GitHub statistics"/>
+<img src="generated/stats.svg" height="165" alt="GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yassine-Drira&layout=compact&hide_border=true&bg_color=09090F&title_color=B7A5FF&text_color=C9C6D5" height="165" alt="Most used languages"/>
+<img src="generated/top-langs.svg" height="165" alt="Most used languages"/>
 
 <br/><br/>
 
