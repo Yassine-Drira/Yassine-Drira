@@ -11,7 +11,7 @@
   <g transform="translate(366, 108)">
     <circle cx="0" cy="0" r="38" stroke="#231F38" stroke-width="6" fill="none"/>
     <circle cx="0" cy="0" r="38" stroke="#9B8AFB" stroke-width="6" stroke-linecap="round" fill="none"
-      stroke-dasharray="238.76" stroke-dashoffset="45.14"
+      stroke-dasharray="238.76" stroke-dashoffset="43.81"
       transform="rotate(-90)"/>
     <text x="0" y="1" class="rank-text">A</text>
   </g>
